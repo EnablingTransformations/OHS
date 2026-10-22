@@ -751,8 +751,10 @@
     /* === Ticket Cards (3-column) === */
     .compare-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-columns: 1fr 1fr;
       gap: 18px;
+      max-width: 760px;
+      margin: 0 auto;
     }
     @media (max-width: 900px) {
       .compare-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
@@ -899,15 +901,6 @@
     "offers": [
       {
         "@type": "Offer",
-        "name": "General Admission",
-        "price": "147",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://optimalhealthco.com",
-        "validFrom": "2026-01-01"
-      },
-      {
-        "@type": "Offer",
         "name": "VIP",
         "price": "247",
         "priceCurrency": "USD",
@@ -946,7 +939,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#" class="nav-logo" style="display:flex; align-items:center; gap:10px;"><img src="https://res.cloudinary.com/didlj0gdc/image/upload/f_auto,q_auto,c_fill,w_76,h_76/v1775712040/ohs_surprise.jpg" alt="Optimal Health Summit Logo" width="38" height="38" decoding="async" style="width:38px; height:38px; border-radius:50%; object-fit:cover; flex-shrink:0;" /><span class="nav-logo-text"><span class="brand-full">Optimal <span>Health</span> Summit</span><span class="brand-tight">Optimal<span>Health</span>Summit</span> <span class="nav-logo-date" style="color:var(--accent); white-space:nowrap;">JANUARY 23–24 · <span style="color:var(--white);">Los Angeles, CA</span></span></span></a>
       <ul class="nav-links">
         <li><a href="#speakers">Experts</a></li>
-        <li><a href="#schedule">Schedule</a></li>
+
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#expo">Expo</a></li>
         <li><a href="#" onclick="openModal(); return false;">Contact</a></li>
@@ -958,7 +951,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="nav-mobile" id="navMobile">
       <a href="#speakers" onclick="closeNav()">Experts</a>
-      <a href="#schedule" onclick="closeNav()">Schedule</a>
+
       <a href="#pricing" onclick="closeNav()">Pricing</a>
       <a href="#expo" onclick="closeNav()">Expo</a>
       <a href="#faq" onclick="closeNav()">FAQ</a>
@@ -1009,7 +1002,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div>🎫 Includes access to the LA fitness expo with <span style="color: var(--accent);">45,000+</span> attendees and <span style="color: var(--accent);">300+</span> exhibitors.</div>
       </div>
       <div style="display: none; margin: 0 0 16px; color: rgba(255,255,255,0.95); font-size: 1.02rem; font-weight: 700; letter-spacing: 0.5px;">
-        💎 <span style="color: var(--accent);">$147</span> GA / <span style="color: var(--accent);">$247</span> VIP / <span style="color: var(--accent);">$497</span> Ultra VIP
+        💎 <span style="color: var(--accent);">$247</span> VIP / <span style="color: var(--accent);">$497</span> Ultra VIP
       </div>
       <div style="display:inline-flex; align-items:center; gap:8px; padding:6px 14px; margin:0 0 16px; background:rgba(255,212,77,0.12); border:1px solid rgba(255,212,77,0.35); border-radius:100px; color:#fff; font-size:0.92rem; font-weight:600;">
         <span style="display:inline-flex; align-items:center; letter-spacing:2px; line-height:1; font-size:1.5em;">
@@ -1195,19 +1188,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         You'll work with the experts in the room to <em style="color: var(--accent); font-style: italic;">permanently reprogram your daily habits and rewire your default mental state — so the transformation actually sticks.</em><br/><br/>
         <em style="color: var(--accent); font-style: italic;">No temporary hype or buzz that disappears by Monday.</em><br/>
         You'll leave with the breakthroughs, clarity, and momentum to achieve your health and life goals.<br/><br/>
-        And the best part? You'll have <em style="color: var(--accent); font-style: italic;">direct access to ask them your most pressing questions</em> and build real connections with them and 500+ others over breakfast, lunch and the after-event networking social.
-        <span style="display:block; margin-top:14px; font-size:0.95rem; color: #fff; line-height:1.55;"><span style="display:inline-block; font-size:1.25rem; font-weight:800; color: var(--accent); background: rgba(255,212,77,0.12); padding: 4px 10px; border-radius: 6px; margin-bottom: 6px;">Healthy Biohacker-Approved Breakfast, Lunch &amp; Snacks Included<sup>*</sup></span><br/>High protein from non-processed meats, organic eggs and legumes, healthy fats, nuts, vegetables and fruits/berries, minimally processed carbs. No added sugars. No seed/vegetable oils. <em><sup>*</sup> But not limited to: Other popular food items will be available for enjoyment by everyone.</em></span>
+        And the best part? You'll have <em style="color: var(--accent); font-style: italic;">direct access to ask them your most pressing questions</em> and build real connections with them and 500+ others over the two days and the after-event networking social.
       </p>
-      <div style="margin-top: 24px; text-align: center;">
-        <img src="https://res.cloudinary.com/didlj0gdc/image/upload/f_auto,q_auto:eco,w_640/v1780207911/Brkfst_Lunch_yf6ags.jpg"
-             srcset="https://res.cloudinary.com/didlj0gdc/image/upload/f_auto,q_auto:eco,w_400/v1780207911/Brkfst_Lunch_yf6ags.jpg 400w,
-                     https://res.cloudinary.com/didlj0gdc/image/upload/f_auto,q_auto:eco,w_640/v1780207911/Brkfst_Lunch_yf6ags.jpg 640w"
-             sizes="(max-width: 768px) 90vw, 640px"
-             width="720" height="405"
-             alt="Healthy breakfast and lunch served at the Optimal Health Summit"
-             loading="lazy"
-             style="width:100%; max-width:720px; height:auto; border-radius:16px; box-shadow:0 12px 40px rgba(0,0,0,0.35);" />
-      </div>
       <div style="margin-top: 30px;">
         <a href="#" onclick="openTicket(); return false;" class="cta" style="font-size:1.05rem; padding:14px 36px;">
           Reserve My Seat →
@@ -1435,23 +1417,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="compare-grid">
 
-          <!-- GA Column -->
-          <div class="ticket-card ticket-ga">
-            <div class="ticket-head">
-              <div class="ticket-label" style="font-size:0.72rem; font-weight:800; letter-spacing:1px; color:#5ef0d0; text-transform:uppercase;">General Admission</div>
-              <div style="font-size:0.72rem; font-weight:800; letter-spacing:1px; color:#5ef0d0; text-transform:uppercase; margin-bottom:2px;">Super Early Bird</div>
-              <div class="ticket-price">$147 <span style="text-decoration:line-through; margin-left:6px;">$397</span></div>
-              <div class="ticket-sub" style="color:#5ef0d0; font-weight:800; font-size:1.05rem;">Save $250 · ends November 1, 2026</div>
-            </div>
-            <ul class="ticket-list" style="color: rgba(255,255,255,0.92);">
-              <li><span class="check" style="color: #5ef0d0;">✓</span><span>Access to all expert keynotes &amp; panels</span></li>
-              <li><span class="check" style="color: #5ef0d0;">✓</span><span>Expo hall with hands-on demos</span></li>
-              <li><span class="check" style="color: #5ef0d0;">✓</span><span>Includes full access to the LA Fitness expo ($63 cost per ticket included)</span></li>
-              <li><span class="check" style="color: #5ef0d0;">✓</span><span>Networking with 500+ like-minded individuals</span></li>
-            </ul>
-            <a href="#" onclick="openTicket(); return false;" class="ticket-cta ticket-cta-ghost">Choose GA →</a>
-          </div>
-
           <!-- VIP Column -->
           <div class="ticket-card ticket-vip">
             <div class="ticket-badge ticket-badge-orange">⭐ Best Value</div>
@@ -1461,8 +1426,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="ticket-price">$247 <span style="text-decoration:line-through; margin-left:6px;">$697</span></div>
               <div class="ticket-sub" style="color: var(--accent); font-weight:800; font-size:1.05rem;">Save $450 · ends November 1, 2026</div>
             </div>
-            <div class="ticket-includes" style="color: var(--accent);">Everything in GA, plus:</div>
+            <div class="ticket-includes" style="color: var(--accent);">Includes:</div>
             <ul class="ticket-list" style="color: #fff;">
+              <li><span class="check" style="color: var(--accent);">✓</span><span>Access to all expert keynotes &amp; panels</span></li>
+              <li><span class="check" style="color: var(--accent);">✓</span><span>Expo hall with hands-on demos</span></li>
+              <li><span class="check" style="color: var(--accent);">✓</span><span>Full access to the LA Fitness expo ($63 cost per ticket included)</span></li>
+              <li><span class="check" style="color: var(--accent);">✓</span><span>Networking with 500+ like-minded individuals</span></li>
               <li><span class="check" style="color: var(--accent);">✓</span><span><strong>Priority seating + lunch with the speakers</strong></span></li>
               <li><span class="check" style="color: var(--accent);">✓</span><span><strong>GutID Microbiome Test Kit at $100–$200 Discount</strong></span></li>
               <li><span class="check" style="color: var(--accent);">✓</span><span><strong>Swag bag with healthy goodies</strong></span></li>
@@ -1619,7 +1588,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
-  <section class="schedule" id="schedule">
+  <section class="schedule" id="schedule" style="display:none;">
     <div class="wrap" style="text-align:center;">
       <span class="section-tag tag-purple">Agenda</span>
       <h2 class="rv" style="font-family:var(--font-head); color:#fff; font-size:clamp(1.6rem, 3.5vw, 2.2rem); margin: 12px 0 8px;">A Weekend Designed for <em style="color: var(--accent); font-style: italic;">Transformation</em></h2>
@@ -1972,7 +1941,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
   <!-- EVENT PHOTO - BOTTOM -->
-  <div style="background: #12102e; padding: 40px 0; text-align:center;">
+  <div style="display:none; background: #12102e; padding: 40px 0; text-align:center;">
     <div class="wrap rv" style="max-width:816px; margin:0 auto; border-radius:20px; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,0.3); position:relative;">
       <div style="position:absolute; top:0; left:0; right:0; padding:18px 24px; background:linear-gradient(180deg, rgba(0,0,0,0.6) 0%, transparent 100%); z-index:2;">
         <p style="font-family:var(--font-head); color:#fff; font-size:1.2rem; margin:0; text-shadow:0 2px 8px rgba(0,0,0,0.4);">After-Event Networking Social/Mixer</p>
