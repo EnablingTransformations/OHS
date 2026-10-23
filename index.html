@@ -2400,7 +2400,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       fetch('https://formspree.io/f/xaqggeye', {
         method: 'POST',
         body: JSON.stringify({ name: name, email: email, source: 'ticket_intent' }),
-        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+        keepalive: true
       }).catch(function(){});
 
       window._ticketLeadCaptured = true;
@@ -2416,35 +2417,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       // Track InitiateCheckout event for Meta Pixel
       if (typeof fbq === 'function') fbq('track', 'InitiateCheckout');
 
-      // Reset any VIP/Ultra VIP reminder banners from previous opens
-      const reminder = document.getElementById('vipReminderBanner');
-      if (reminder) reminder.style.display = 'none';
-      const ultraReminder = document.getElementById('ultraVipReminderBanner');
-      if (ultraReminder) ultraReminder.style.display = 'none';
-
-      // Open iframe modal for all devices (Apple Pay / Google Pay work via verified Stripe domain)
-      openOverlay('ticketModal');
-      const c = document.getElementById('lumaContainer');
-      if (!c.querySelector('iframe')) {
-        const iframe = document.createElement('iframe');
-        iframe.src = 'https://luma.com/embed/event/evt-yNVfii0gMSnkeAg/simple';
-        iframe.width = '100%';
-        iframe.height = '450';
-        iframe.frameBorder = '0';
-        iframe.style = 'border:1px solid #bfcbda88; border-radius:4px; display:block;';
-        iframe.setAttribute('allow', 'payment *; publickey-credentials-get *; fullscreen *; clipboard-write *; clipboard-read *; web-share *; cross-origin-isolated; encrypted-media *');
-        iframe.setAttribute('allowpaymentrequest', 'true');
-        iframe.setAttribute('allowfullscreen', 'true');
-        c.appendChild(iframe);
-      }
-
-      // Show tier reminder banner if a VIP/Ultra CTA triggered this
-      if (window._pendingTier === 'vip') {
-        const r = document.getElementById('vipReminderBanner'); if (r) r.style.display = 'block';
-      } else if (window._pendingTier === 'ultra') {
-        const r = document.getElementById('ultraVipReminderBanner'); if (r) r.style.display = 'block';
-      }
       window._pendingTier = null;
+
+      // Send buyers to The Fit Expo LA ticket page (replaces Luma checkout).
+      // Short delay lets the Meta Pixel events send before the page changes.
+      setTimeout(function() {
+        window.location.href = 'https://www.thefitexpo.com/cities/los-angeles/los-angeles-tickets/';
+      }, 300);
     }
 
     function openVIPTicket() {
