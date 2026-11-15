@@ -939,7 +939,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="#speakers">Experts</a></li>
         <li style="display:none;"><a href="#schedule">Schedule</a></li>
 
-        <li><a href="#pricing">Pricing</a></li>
+        <li style="display:none;"><a href="#pricing">Pricing</a></li>
         <li><a href="#expo">Expo</a></li>
         <li><a href="#" onclick="openModal(); return false;">Contact</a></li>
         <li><a href="#" onclick="openTicket(); return false;" class="nav-cta">Reserve Seat</a></li>
@@ -952,7 +952,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#speakers" onclick="closeNav()">Experts</a>
       <a href="#schedule" onclick="closeNav()" style="display:none;">Schedule</a>
 
-      <a href="#pricing" onclick="closeNav()">Pricing</a>
+      <a href="#pricing" onclick="closeNav()" style="display:none;">Pricing</a>
       <a href="#expo" onclick="closeNav()">Expo</a>
       <a href="#faq" onclick="closeNav()">FAQ</a>
       <a href="#" onclick="closeNav(); openModal(); return false;">Contact</a>
@@ -1732,6 +1732,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div style="color: rgba(255,255,255,0.8); font-size: 0.88rem; font-weight: 600; margin-top: 2px;">Founder, Optimal Health Summit</div>
         </div>
       </div>
+
+      <!-- ADVISORY BOARD -->
+      <div class="advisory-board rv" style="margin-top: 56px; padding-top: 44px; border-top: 1px solid rgba(255,255,255,0.15);">
+        <h3 style="font-family: var(--font-head); color: #fff; font-size: clamp(1.4rem, 3vw, 1.8rem); margin: 0 0 24px; text-align: center;">Advisory Board</h3>
+        <div style="display: grid; gap: 16px;">
+          <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(232,145,58,0.25); border-radius: 12px; padding: 22px 24px; text-align: left;">
+            <div style="font-family: var(--font-head); color: var(--accent); font-size: 1.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 10px;">Angela Davies</div>
+            <p style="margin: 0 0 10px;">Angela is a member of the Optimal Health Summit advisory board, bringing live event logistics expertise, partner support, and financial acumen to the board.</p>
+            <p style="margin: 0;">She is passionate about live events and has produced large and small curated events for more than 20 years. Davies is currently VP, Partners at TheFitExpo and previously secured partners for YogaFit's Mind Body Fitness event. With roots in Corporate Wellness, she loves to support brands who are pushing out opportunities for communities to be well and for individuals to discover new strategies to optimize their health. Continuing to teach yoga, cycle, &amp; group fitness classes has enriched her life and is always an asset to any project or event she manages.</p>
+          </div>
+          <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(232,145,58,0.25); border-radius: 12px; padding: 22px 24px; text-align: left;">
+            <div style="font-family: var(--font-head); color: var(--accent); font-size: 1.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 10px;">Dr. Chelsea Grow</div>
+            <p style="margin: 0;">Chelsea is a Board Certified Neurologist specializing in brain health, cognitive performance, and neurological wellness strategies.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2136,7 +2152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div id="discountForm">
         <div class="discount-badge">🎉 Limited Time Offer</div>
         <div class="discount-title">Get a <span>Discount</span><br/>on Your Ticket</div>
-        <p class="discount-sub">Enter your email to receive your exclusive discount code.</p>
+        <p class="discount-sub">Enter your email to receive your discount code. The discount is applied at checkout when you buy your ticket at TheFitExpo.</p>
         <div class="discount-form">
           <input class="discount-input" id="discount-name" type="text" placeholder="Enter your full name" />
           <input class="discount-input" id="discount-email" type="email" placeholder="Enter your email address" oninput="var e=document.getElementById('discountError'); if(e) e.style.display='none'; this.style.borderColor=''; window._discountTypoConfirmed=false; window._discountFakeConfirmed=false;" required />
@@ -2148,8 +2164,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="discount-success" id="discountSuccess">
         <div class="big-check">🎉</div>
         <h3>Your Code Is Ready!</h3>
-        <p style="color:#5ef0d0; font-size:0.95rem; font-weight:700; margin:8px 0 14px;">✅ Already copied to your clipboard — just paste it at checkout.</p>
-        <div class="discount-code" id="discountCodeBox">HEALTHISWEALTH</div>
+        <p style="color:#5ef0d0; font-size:0.95rem; font-weight:700; margin:8px 0 14px;">✅ Already copied to your clipboard.</p>
+        <p style="color:#fff; font-size:0.92rem; line-height:1.5; margin:0 0 14px;">Enter this code at checkout on TheFitExpo ticket page and the discount will be applied to your purchase.</p>
+        <div class="discount-code" id="discountCodeBox">OHS10</div>
         <button onclick="copyDiscountCode()" id="copyBtn" style="background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:8px 20px; border-radius:50px; cursor:pointer; font-size:0.85rem; font-weight:700; margin-bottom:12px; font-family:var(--font-body);">📋 Copy Again</button>
         <p style="color: rgba(255,255,255,0.7); font-size: 0.88rem;">See you January 23–24!</p>
         <a href="#" onclick="closeDiscount(); setTimeout(function(){ openTicket(); }, 300); return false;" style="display:inline-block; margin-top:14px; background:var(--accent); color:#fff; font-weight:700; padding:12px 28px; border-radius:50px; font-size:0.95rem; text-decoration:none; cursor:pointer;">🎟️ Get Tickets Now →</a>
@@ -2317,7 +2334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       }
     }
 
-    // ===== MOTHERS DAY PROMO REMOVED — reverted to default HEALTHISWEALTH discount =====
+    // ===== MOTHERS DAY PROMO REMOVED — reverted to default OHS10 discount =====
 
     function openVideoModal(youtubeId) {
       const modal = document.getElementById('videoModal');
@@ -2339,7 +2356,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.addEventListener('keydown', e => { if (e.key === 'Escape') ['ticketModal','contactModal','policyModal','privacyModal','termsModal'].forEach(closeOverlay); });
 
     function copyDiscountCode() {
-      navigator.clipboard.writeText(window.DISCOUNT_CODE || 'HEALTHISWEALTH').then(() => {
+      navigator.clipboard.writeText(window.DISCOUNT_CODE || 'OHS10').then(() => {
         const btn = document.getElementById('copyBtn');
         btn.textContent = '✅ Copied!';
         btn.style.background = 'rgba(16,185,129,0.3)';
@@ -2352,7 +2369,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       }).catch(() => {
         // Fallback for older browsers
         const el = document.createElement('textarea');
-        el.value = window.DISCOUNT_CODE || 'HEALTHISWEALTH';
+        el.value = window.DISCOUNT_CODE || 'OHS10';
         document.body.appendChild(el);
         el.select();
         document.execCommand('copy');
@@ -2751,9 +2768,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       emailInput.style.borderColor = '#10b981';
 
       // Auto-copy discount code to clipboard immediately
-      navigator.clipboard.writeText(window.DISCOUNT_CODE || 'HEALTHISWEALTH').catch(() => {
+      navigator.clipboard.writeText(window.DISCOUNT_CODE || 'OHS10').catch(() => {
         const el = document.createElement('textarea');
-        el.value = window.DISCOUNT_CODE || 'HEALTHISWEALTH';
+        el.value = window.DISCOUNT_CODE || 'OHS10';
         document.body.appendChild(el);
         el.select();
         document.execCommand('copy');
@@ -2763,7 +2780,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       // Send to Formspree for email collection
       fetch('https://formspree.io/f/mzdlleba', {
         method: 'POST',
-        body: JSON.stringify({ name: name, email: email, code: (window.DISCOUNT_CODE || 'HEALTHISWEALTH'), source: 'discount_popup' }),
+        body: JSON.stringify({ name: name, email: email, code: (window.DISCOUNT_CODE || 'OHS10'), source: 'discount_popup' }),
         headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }
       }).catch(() => {});
 
@@ -2775,10 +2792,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       if (scriptURL) {
         fetch(scriptURL, {
           method: 'POST',
-          body: JSON.stringify({ name: name, email: email, code: (window.DISCOUNT_CODE || 'HEALTHISWEALTH') }),
+          body: JSON.stringify({ name: name, email: email, code: (window.DISCOUNT_CODE || 'OHS10') }),
           headers: { 'Content-Type': 'application/json' }
         }).catch(() => {}); // fail silently
       }
+
+      // Email already captured here, so skip the email gate on the way to tickets
+      window._ticketLeadCaptured = true;
 
       document.getElementById('discountForm').style.display = 'none';
       document.getElementById('discountSuccess').style.display = 'block';
